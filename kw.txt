@@ -1,0 +1,4 @@
+SELECT kod, nazwa, cena FROM kursy ORDER BY cena ASC; 
+SELECT nazwa FROM kursy; 
+INSERT INTO uczestnicy VALUES (NULL,"Tadeusz","Wysocki",36); 
+SELECT kursy.nazwa, COUNT(*) as ilosc FROM kursy_uczestnicy INNER JOIN kursy ON kursy.kod=kursy_uczestnicy.kod_kursu GROUP BY kursy_uczestnicy.kod_kursu; 

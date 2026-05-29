@@ -1,0 +1,8 @@
+body{font-family: "Century Gothic", sans-serif; text-align: center; background-color: #fce4ec;}
+header, footer{background-color: #880e4f; color: white; padding: 10px; letter-spacing: 20px;}
+#l{float: left; width: 50%; height: 600px; overflow: auto;}
+#p{float: left; width: 40%; height: 500px; background-color: #880e4f; color: white; margin: 35px; box-shadow: 10px 10px 15px dimgray;}
+footer{clear: both;}
+table{ margin: auto; width: 70%;}
+button,input,select{margin: 5px; width: 70%;}
+tr:hover{background-color: #f8bbd0;}
